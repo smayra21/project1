@@ -1,0 +1,38 @@
+h1 {
+    color:aqua;
+
+}
+.cl1 {
+    color: burlywood
+}
+#id1{
+    background-color: aqua;
+}
+h1:hover{
+    color:chocolate;
+}
+a[href= "https://open.spotify.com/embed/track/7GhIk7Il098yCjg4BQjzvb"] {
+    color:yellowgreen
+
+}
+.cl1 { 
+    /* background-color: color(srgb red green blue); This is invalid CSS */
+}
+.cl2 {
+    background-color: bisque;
+}
+.cl3 {
+    /* background-color:color-mix(in hsl shorter hue, color percentage, color percentage); This is invalid CSS */
+}
+body{
+    font-family: Arial, Helvetica, sans-serif; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    backdrop-filter: blur(5px);
+    background-attachment: fixed;
+    background-blend-mode: lighten;
+    background-image: url("thala.jpg");
+    background-color: rgba(255, 255, 255, 0.5); /* Added to lighten the background image */
+}
